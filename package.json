@@ -1,0 +1,18 @@
+{
+  "name": "talent-vault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Talent Vault candidate registration and profile portal",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^10.6.8"
+  }
+}
